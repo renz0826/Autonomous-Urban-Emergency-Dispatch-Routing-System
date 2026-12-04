@@ -44,3 +44,9 @@ Attributes:
 Diff Attributes:
   *.ipynb: diff: ipynb
 ```
+
+#### Module 1 — A* route planning flow
+
+![Module 1 — A* dynamic route planning flow](docs/architecture/module-1-route-planning-flow.png)
+
+The diagram is drawn in FigCraft; its editable source is `docs/architecture/module-1-route-planning-flow.figcraft`. The step-by-step notes for writing the Module 1 cell are in [docs/MODULE_1_GUIDE.md](docs/MODULE_1_GUIDE.md).
